@@ -1,0 +1,110 @@
+.footer {
+  background: #fff;
+  padding: 40px 60px 24px;
+}
+
+.footer-top {
+  display: flex;
+  gap: 80px;
+  padding-bottom: 32px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-brand-name {
+  font-family: 'Inria Serif', serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #010101;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.footer-address p,
+.footer-contacts p {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #000;
+  margin: 2px 0;
+  font-weight: 500;
+}
+
+.footer-address p strong,
+.footer-contacts p strong,
+.footer-social p strong {
+  font-weight: 700;
+}
+
+.footer-social p {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #000;
+  margin: 0 0 12px 0;
+  font-weight: 500;
+}
+
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-social-icons img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.footer-social-icons img:hover {
+  transform: scale(1.1);
+  opacity: 0.85;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(0,0,0,0.41);
+  margin: 0 0 16px 0;
+  box-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.footer-copyright {
+  font-family: 'Inria Serif', serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000;
+}
+
+.footer-links {
+  display: flex;
+  gap: 48px;
+}
+
+.footer-links a {
+  font-family: 'Inria Serif', serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #E5368B;
+  border-bottom-color: #E5368B;
+}
